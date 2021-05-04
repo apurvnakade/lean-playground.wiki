@@ -10,4 +10,4 @@ I should explore these definitions better and try to figure out what is going on
 However, the statement is true for `numeric pre-games`, where the numeric pre-games are the ones for which the Left moves are (recursively) less than the Right moves, which is even more surprising for me.
 
 The practical ramifications of this are that when it comes to proving that product of two numeric pre-games is a pre-game, I /simultaneously/ need to prove that the product of two positive numeric pre-games is positive.
-Seeing at how complicated all this is turning out to be, I'm amazed at how Conway was able to come up with the /correct/ definitions!
+Seeing how complicated all this is turning out to be, I'm amazed at how Conway was able to come up with the /correct/ definitions!
