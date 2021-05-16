@@ -1,13 +1,19 @@
 * Surreal numbers
+** < is not transitive
+[2021-05-16 Sun]
+Turns out that =<= is not even transitive :( :( 
+This is a disaster. It makes me wonder if the definition of =<= is not the right definition.
+
 ** < does not imply \le
 [2021-05-04 Tue]
 
-Today I learned this very surprising fact that it is not true in general that $x < y$ implies that $x \le y$ for `pre-games`!!
+Today I learned this very surprising fact that it is not true in general that $x < y$ implies that $x \le y$ for =pre-games=!!
 This is really surprising as I would have expected that $x \le y := x < y \vee x \simeq y$.
 I'm guessing that the problem is with having $\simeq$ instead of $=$ but I'm not happy with this explanation.
 I should explore these definitions better and try to figure out what is going on.
 
-However, the statement is true for `numeric pre-games`, where the numeric pre-games are the ones for which the Left moves are (recursively) less than the Right moves, which is even more surprising for me.
+However, the statement is true for =numeric pre-games=, where the numeric pre-games are the ones for which the Left moves are (recursively) less than the Right moves, which is even more surprising for me.
 
 The practical ramifications of this are that when it comes to proving that product of two numeric pre-games is a pre-game, I /simultaneously/ need to prove that the product of two positive numeric pre-games is positive.
 Seeing how complicated all this is turning out to be, I'm amazed at how Conway was able to come up with the /correct/ definitions!
+
