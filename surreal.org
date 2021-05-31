@@ -1,6 +1,6 @@
 * Surreal numbers
 
-** multiplication of surreal numbers
+** Multiplication for surreal numbers
 [2021-05-30 Sun]
 
 Defining multiplication for surreal numbers is turning to be an impossible task. The proof requires you to prove that for any surreal numbers `x` and `y` every entry on the left of `x * y` is less that every entry on the right of `x * y`. This in turn relies on the following statement: for pre-games `a, b, A, B`, if `a < A` and `b < B` then `a * B + b * A < a * A + b * B`. Proving this by induction is too tedious. It is not uncommon to have large proofs in math, but you typically end up breaking the proof into smaller parts. I'm not able to do this here. In Conway's book, he simply says that this is easy algebra and leaves it to the reader - which is true - but Lean is too dumb to understand this :(
